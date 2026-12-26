@@ -16,7 +16,7 @@ jobs:
     - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
     - name: Install fontconfig for slint
       run: sudo apt-get update && sudo apt-get install -y libfontconfig1-dev
-    - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266
+    - uses: Swatinem/rust-cache@770a4141d216c808f6a0edd5ce7e70f2a7731e2f
     - name: Run checks
       run: cargo check --verbose --all-targets
     - name: Run stern's trybuild tests
